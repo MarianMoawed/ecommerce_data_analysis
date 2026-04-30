@@ -17,6 +17,8 @@ This project analyzes e-commerce sales data using PostgreSQL and Power BI, cover
 2. Average Order Value $690
 3. Total Customers 200
 4. Total Transactions 1,000
+
+
 ### Key Insights
 
 1. Sales declined consistently in months 3, 6, and 11, signaling predictable quarterly slowdowns likely tied to post-peak normalization, mid-year resets, and year-end fatigue.
@@ -32,6 +34,12 @@ This project analyzes e-commerce sales data using PostgreSQL and Power BI, cover
 6. Specific categories like books and clothing attract significantly more one-time buyers compared to others, driving volume but limiting repeat revenue potential.
 
 7. Active wear smartwatches generated the highest revenue across all product categories, dominating total sales value at 17% of overall sales and indicating strong demand for premium fitness tech.
+
+
+## Dashboard
+![Page 1](images/sales&products_overview.png)
+![Page 2](images/customer_analysis.png)
+
 
 ### Recommendations
 
@@ -72,7 +80,10 @@ To set up the project, follow these steps:
 3. Set up the database:
    - Open PostgreSQL and create a new database called `ecommerce`
    - Run `schema.sql` to create the tables
-   - Run `sample_data.sql` to insert the data
+   - download the data from kaggle through this link 
+   [text](https://www.kaggle.com/datasets/chadwambles/ecommerce-transactions)
+   
+   - import the data to the tables in the database in pgAdmin
 
 4. Run the analysis:
    - Open `analysis.sql` in pgAdmin and execute the queries
@@ -83,18 +94,7 @@ To set up the project, follow these steps:
    - Open the `.pbix` file included in the repository
 
    
-## Dashboard
-![Page 1](images/sales&products_overview.png)
-![Page 2](images/customer_analysis.png)
 
-## Usage
-
-To run the analysis, execute the following SQL scripts in PostgreSQL:
-
-1. `schema.sql` - to set up the database schema.
-2. `analysis.sql` - to perform the data analysis.
-
-After running the scripts, you can visualize the results in Power BI.
 
 ## Contributing
 
